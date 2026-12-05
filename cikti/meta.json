@@ -1,0 +1,166 @@
+{
+ "temizlik": {
+  "0. Ham veri": {
+   "satir": 1067371,
+   "musteri": 5942,
+   "not": ""
+  },
+  "1. Yinelenen satirlar cikarildi": {
+   "satir": 1033034,
+   "musteri": 5942,
+   "not": "34,337 satir"
+  },
+  "2. Kimliksiz satirlar cikarildi": {
+   "satir": 797883,
+   "musteri": 5942,
+   "not": "235,151 satir, 2,565,542 GBP"
+  },
+  "3. Muhasebe kodlari cikarildi": {
+   "satir": 796474,
+   "musteri": 5878,
+   "not": "1,409 satir, net -203,139 GBP"
+  },
+  "4. 'A' duzeltme faturalari cikarildi": {
+   "satir": 796474,
+   "musteri": 5878,
+   "not": "0 satir"
+  },
+  "5. Negatif fiyatli satirlar cikarildi": {
+   "satir": 796474,
+   "musteri": 5878,
+   "not": "0 satir; fiyati 0 olan 60 satir birakildi (0 gelir)"
+  },
+  "6. Iade satirlari isaretlendi (netlenir)": {
+   "satir": 796474,
+   "musteri": 5878,
+   "not": "17,772 satir, 724,538 GBP iade"
+  }
+ },
+ "uc_deger": {
+  "satir_geliri_p999": 825.0,
+  "satir_geliri_max": 168469.6,
+  "satir_geliri_min": -168469.6,
+  "p999_ustu_satir": 795,
+  "en_buyuk_satirlar": [
+   {
+    "Invoice": "C581484",
+    "StockCode": "23843",
+    "Quantity": -80995,
+    "Price": 2.08,
+    "satir_geliri": -168469.6,
+    "musteri_id": "16446",
+    "InvoiceDate": "2011-12-09 09:27:00"
+   },
+   {
+    "Invoice": "581483",
+    "StockCode": "23843",
+    "Quantity": 80995,
+    "Price": 2.08,
+    "satir_geliri": 168469.6,
+    "musteri_id": "16446",
+    "InvoiceDate": "2011-12-09 09:15:00"
+   },
+   {
+    "Invoice": "C541433",
+    "StockCode": "23166",
+    "Quantity": -74215,
+    "Price": 1.04,
+    "satir_geliri": -77183.6,
+    "musteri_id": "12346",
+    "InvoiceDate": "2011-01-18 10:17:00"
+   },
+   {
+    "Invoice": "541431",
+    "StockCode": "23166",
+    "Quantity": 74215,
+    "Price": 1.04,
+    "satir_geliri": 77183.6,
+    "musteri_id": "12346",
+    "InvoiceDate": "2011-01-18 10:01:00"
+   },
+   {
+    "Invoice": "556444",
+    "StockCode": "22502",
+    "Quantity": 60,
+    "Price": 649.5,
+    "satir_geliri": 38970.0,
+    "musteri_id": "15098",
+    "InvoiceDate": "2011-06-10 15:28:00"
+   },
+   {
+    "Invoice": "530715",
+    "StockCode": "84347",
+    "Quantity": 9360,
+    "Price": 1.69,
+    "satir_geliri": 15818.4,
+    "musteri_id": "15838",
+    "InvoiceDate": "2010-11-04 11:36:00"
+   }
+  ]
+ },
+ "pencereler": {
+  "egitim_ozellik": [
+   "2009-12-01",
+   "2010-12-01",
+   365
+  ],
+  "egitim_hedef": [
+   "2010-12-01",
+   "2011-06-02",
+   183
+  ],
+  "test_ozellik": [
+   "2010-06-10",
+   "2011-06-10",
+   365
+  ],
+  "test_hedef": [
+   "2011-06-10",
+   "2011-12-10",
+   183
+  ]
+ },
+ "veri_donemi": [
+  "2009-12-01 07:45:00",
+  "2011-12-09 12:50:00"
+ ],
+ "toplam_net_gelir": 16492578.56,
+ "fatura_say": 44113,
+ "iade_fatura_say": 7399,
+ "musteri_say": 5878,
+ "ulke_say": 41,
+ "urun_say": 4636,
+ "hizmet_kodlari": [
+  "C2",
+  "C3",
+  "DOT",
+  "POST"
+ ],
+ "muhasebe_kodlari": [
+  "ADJUST",
+  "ADJUST2",
+  "AMAZONFEE",
+  "B",
+  "BANK CHARGES",
+  "CRUK",
+  "D",
+  "DCGSSBOY",
+  "DCGSSGIRL",
+  "GIFT_0001_10",
+  "GIFT_0001_20",
+  "GIFT_0001_30",
+  "GIFT_0001_40",
+  "GIFT_0001_50",
+  "GIFT_0001_60",
+  "GIFT_0001_70",
+  "GIFT_0001_80",
+  "GIFT_0001_90",
+  "M",
+  "PADS",
+  "S",
+  "SP1002",
+  "TEST001",
+  "TEST002",
+  "TEST003"
+ ]
+}
