@@ -3,6 +3,19 @@
 Ana teslimat: **`rapor.html`** — tarayıcıda çift tıklayarak açılır, internet bağlantısı gerektirmez.
 Grafikler HTML içine gömülü SVG'dir; dışarıdan betik veya yazı tipi indirmez.
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Önümüzdeki altı ayda hangi müşterinin ne kadar gelir bırakacağını tahmin edip pazarlama bütçesini buna göre dağıtmak. |
+| **Yaklaşım** | Bir online perakendecinin 1.067.371 fatura satırında iadeleri netleyip eğitim ve testi takvime göre ayırdım; olasılıksal müşteri modellerini (BG/NBD + Gamma-Gamma) ve makine öğrenmesini aynı test döneminde, basit bir kuralla birlikte karşılaştırdım. |
+| **Bulgu** | En iyi model “son 180 günü taşı” kuralını yalnızca %5,3 geçiyor. Gelirin %67'si 796 Şampiyon müşteride; Riskli segmentte model en çok yanılıyor ama bu müşterilerin %55'i geri döndü. |
+| **Önerilen aksiyon** | Bütçeyi tahmin edilen gelirden değil net katkıdan kurmak; Şampiyonlar için tahmini harcama tavanı değil alt sınır saymak; geri kazanım bütçesini belirsizliğin en yüksek olduğu Riskli segmente ayırmak. |
+
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/musteri-yasam-boyu-degeri-clv-tahmini](https://ozgurnurettinozturk.com/musteri-yasam-boyu-degeri-clv-tahmini)
+<!-- /ozet -->
+
 ## Ne yapıldı
 
 Online Retail II veri setinin 25 aylık işlem kayıtları üzerinde, her müşterinin **sonraki 183 günde**
