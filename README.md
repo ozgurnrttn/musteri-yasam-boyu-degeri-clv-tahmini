@@ -13,7 +13,7 @@ Grafikler HTML içine gömülü SVG'dir; dışarıdan betik veya yazı tipi indi
 | **Bulgu** | En iyi model “son 180 günü taşı” kuralını yalnızca %5,3 geçiyor. Gelirin %67'si 796 Şampiyon müşteride; Riskli segmentte model en çok yanılıyor ama bu müşterilerin %55'i geri döndü. |
 | **Önerilen aksiyon** | Bütçeyi tahmin edilen gelirden değil net katkıdan kurmak; Şampiyonlar için tahmini harcama tavanı değil alt sınır saymak; geri kazanım bütçesini belirsizliğin en yüksek olduğu Riskli segmente ayırmak. |
 
-Ayrıntılı anlatım: [ozgurnurettinozturk.com/musteri-yasam-boyu-degeri-clv-tahmini](https://ozgurnurettinozturk.com/musteri-yasam-boyu-degeri-clv-tahmini)
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/musteri-yasam-boyu-degeri-clv-tahmini](https://ozgurnurettinozturk.com/projeler/musteri-yasam-boyu-degeri-clv-tahmini)
 <!-- /ozet -->
 
 ## Ne yapıldı
